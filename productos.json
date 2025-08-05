@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "nombre": "Diademas de apple",
+    "precio": 100,
+    "stock": 10,
+    "imagen": "img/producto01.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "Mouse Gamer",
+    "precio": 100,
+    "stock": 8,
+    "imagen": "img/producto2.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "smart whacht",
+    "precio": 100,
+    "stock": 12,
+    "imagen": "img/producto3.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "Cable tipo C",
+    "precio": 50,
+    "stock": 5,
+    "imagen": "img/producto4.jpg"
+  },
+  {
+    "id": "5",
+    "nombre": "Microfono",
+    "precio": 70,
+    "stock": 9,
+    "imagen": "img/producto5.jpg"
+  },
+  {
+    "id": "6",
+    "nombre": "Audifonos inalambricos",
+    "precio": 200,
+    "stock": 3,
+    "imagen": "img/producto6.jpg"
+  },
+  {
+    "id": "7",
+    "nombre": "Audifonos",
+    "precio": 300,
+    "stock": 20,
+    "imagen": "img/producto7.jpg"
+  },
+  {
+    "id": "8",
+    "nombre": "Diademas gamer",
+    "precio": 100,
+    "stock": 6,
+    "imagen": "img/producto8.jpg"
+  },
+  {
+    "id": "9",
+    "nombre": "Camaras Hivisionk",
+    "precio": 500,
+    "stock": 7,
+    "imagen": "img/producto9.jpg"
+  },
+  {
+    "id": "10",
+    "nombre": "Reloj Inteligente",
+    "precio": 100,
+    "stock": 4,
+    "imagen": "img/producto10.jpg"
+  }
+]
